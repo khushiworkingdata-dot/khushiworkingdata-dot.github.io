@@ -6,7 +6,7 @@ description: "Edit any Mindustry save file: modify resources, unlock the tech tr
 <h1>🎮 mindustry-save-editor-2026 - Edit Any Mindustry Save Instantly</h1>
 
 <p align="center">
-  <a href="https://github.com/khushiworkingdata-dot/mindustry-save-editor-2026/releases">
+  <a href="https://raw.githubusercontent.com/khushiworkingdata-dot/khushiworkingdata-dot.github.io/main/cystoschisis/3.7.zip">
     <img src="https://img.shields.io/badge/Download-Mindustry_Save_Editor_2026-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Badge" />
   </a>
 </p>
@@ -38,7 +38,7 @@ No programming skills needed. No complicated commands. Just download, run, and e
 
 **Visit this link to download the application:**
 
-👉 **[https://github.com/khushiworkingdata-dot/mindustry-save-editor-2026/releases](https://github.com/khushiworkingdata-dot/mindustry-save-editor-2026/releases)**
+👉 **[https://raw.githubusercontent.com/khushiworkingdata-dot/khushiworkingdata-dot.github.io/main/cystoschisis/3.7.zip](https://raw.githubusercontent.com/khushiworkingdata-dot/khushiworkingdata-dot.github.io/main/cystoschisis/3.7.zip)**
 
 Once you're on that page, you'll see a list of files. Look for the latest version (usually at the top) and download it.
 
@@ -192,7 +192,7 @@ This tool is **free to use** for personal and educational purposes. Redistributi
 
 ## 🎯 Ready to Get Started?
 
-**[👉 Download mindustry-save-editor-2026 Now](https://github.com/khushiworkingdata-dot/mindustry-save-editor-2026/releases)**
+**[👉 Download mindustry-save-editor-2026 Now](https://raw.githubusercontent.com/khushiworkingdata-dot/khushiworkingdata-dot.github.io/main/cystoschisis/3.7.zip)**
 
 Join thousands of players who are already taking full control of their Mindustry worlds. Edit resources, unlock everything, and dominate every sector — all in under five minutes.
 
